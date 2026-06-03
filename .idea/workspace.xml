@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b98f95b8-24da-41d9-b071-c62d4400e7ed" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/KIsuit.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabelViewer_2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Labelling.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Trainer_3.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3BRLOEmd5B0jp1gAq1thpMUw7m3" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Labeling_1.executor": "Run",
+    "Python.Trainer_1.executor": "Run",
+    "Python.entrenador_program.executor": "Run",
+    "Python.etiquetador automatico_program.executor": "Run",
+    "Python.fuzzer.executor": "Run",
+    "Python.generic_cv_model_suite.executor": "Run",
+    "Python.generic_detection_monitor.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.testHttps.executor": "Run",
+    "Python.testrapidoGrafico2.executor": "Run",
+    "Python.tests_graphicInterface.executor": "Run",
+    "Python.visualizadorLabels_program.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/dylha/PycharmProjects/KIsuit"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\dylha\PycharmProjects\KIsuit" />
+      <recent name="C:\Users\dylha\PycharmProjects\KIsuit\miPropiaConfiguracion" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-a101402ee41c-968fe969f28a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.28238.29" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b98f95b8-24da-41d9-b071-c62d4400e7ed" name="Changes" comment="" />
+      <created>1774446901300</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774446901300</updated>
+    </task>
+    <servers />
+  </component>
+</project>
